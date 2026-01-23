@@ -1,1 +1,1 @@
-Customer Sample Repo
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=justin-chi-sonarsource_sonar-MemoryLeaks2&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=justin-chi-sonarsource_sonar-MemoryLeaks2)
